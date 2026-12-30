@@ -23,8 +23,8 @@
       "entry_price": 98.13,
       "entry_date": "2026-12-01",
       "cost": 883.17,
-      "stop_loss": 128.39,
-      "highest_price": 135.15
+      "stop_loss": 130.51,
+      "highest_price": 137.38
     },
     "QQQ": {
       "shares": 1,
@@ -54844,6 +54844,353 @@
         }
       ],
       "portfolio_value": 10175.41
+    },
+    {
+      "date": "2026-12-30",
+      "signals": [
+        {
+          "ticker": "AAPL",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 339.98,
+          "rsi": 46.84,
+          "sma_fast": 345.57,
+          "sma_slow": 313.29,
+          "macd": -1.3245,
+          "volume_ratio": 0.68
+        },
+        {
+          "ticker": "MSFT",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 462.17,
+          "rsi": 47.74,
+          "sma_fast": 490.92,
+          "sma_slow": 450.06,
+          "macd": -7.5706,
+          "volume_ratio": 0.6
+        },
+        {
+          "ticker": "GOOGL",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 282.05,
+          "rsi": 47.36,
+          "sma_fast": 288.95,
+          "sma_slow": 333.2,
+          "macd": -0.689,
+          "volume_ratio": 0.69
+        },
+        {
+          "ticker": "NVDA",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 136.67,
+          "rsi": 43.84,
+          "sma_fast": 162.44,
+          "sma_slow": 196.93,
+          "macd": -5.6614,
+          "volume_ratio": 0.63
+        },
+        {
+          "ticker": "AMZN",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 271.84,
+          "rsi": 60.42,
+          "sma_fast": 258.75,
+          "sma_slow": 251.84,
+          "macd": 4.5734,
+          "volume_ratio": 0.66
+        },
+        {
+          "ticker": "META",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 705.19,
+          "rsi": 57.04,
+          "sma_fast": 648.63,
+          "sma_slow": 630.12,
+          "macd": 23.3886,
+          "volume_ratio": 0.8
+        },
+        {
+          "ticker": "TSLA",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 387.54,
+          "rsi": 52.35,
+          "sma_fast": 384.42,
+          "sma_slow": 378.8,
+          "macd": 1.5433,
+          "volume_ratio": 0.62
+        },
+        {
+          "ticker": "JPM",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 308.22,
+          "rsi": 44.98,
+          "sma_fast": 322.91,
+          "sma_slow": 324.74,
+          "macd": -3.8005,
+          "volume_ratio": 0.6
+        },
+        {
+          "ticker": "V",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 443.11,
+          "rsi": 61.59,
+          "sma_fast": 423.5,
+          "sma_slow": 362.96,
+          "macd": 6.6333,
+          "volume_ratio": 0.61
+        },
+        {
+          "ticker": "XOM",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 161.81,
+          "rsi": 54.51,
+          "sma_fast": 164.71,
+          "sma_slow": 156.23,
+          "macd": -0.6481,
+          "volume_ratio": 0.83
+        },
+        {
+          "ticker": "JNJ",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 257.93,
+          "rsi": 43.88,
+          "sma_fast": 266.82,
+          "sma_slow": 251.24,
+          "macd": -2.9389,
+          "volume_ratio": 0.54
+        },
+        {
+          "ticker": "WMT",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 123.3,
+          "rsi": 47.76,
+          "sma_fast": 124.68,
+          "sma_slow": 118.38,
+          "macd": -0.3604,
+          "volume_ratio": 0.61
+        },
+        {
+          "ticker": "PG",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 173.85,
+          "rsi": 53.75,
+          "sma_fast": 169.63,
+          "sma_slow": 150.89,
+          "macd": 1.4869,
+          "volume_ratio": 0.6
+        },
+        {
+          "ticker": "HD",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 324.49,
+          "rsi": 36.35,
+          "sma_fast": 338.22,
+          "sma_slow": 323.95,
+          "macd": -3.5009,
+          "volume_ratio": 0.65
+        },
+        {
+          "ticker": "CVX",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 213.12,
+          "rsi": 56.86,
+          "sma_fast": 213.03,
+          "sma_slow": 196.69,
+          "macd": 0.0729,
+          "volume_ratio": 0.61
+        },
+        {
+          "ticker": "MRK",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 137.2,
+          "rsi": 45.12,
+          "sma_fast": 141.35,
+          "sma_slow": 130.31,
+          "macd": -1.0446,
+          "volume_ratio": 0.46
+        },
+        {
+          "ticker": "PEP",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 138.78,
+          "rsi": 50.23,
+          "sma_fast": 138.41,
+          "sma_slow": 139.25,
+          "macd": 0.6314,
+          "volume_ratio": 0.6
+        },
+        {
+          "ticker": "COST",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 1053.83,
+          "rsi": 52.02,
+          "sma_fast": 1041.95,
+          "sma_slow": 962.31,
+          "macd": 0.2068,
+          "volume_ratio": 0.62
+        },
+        {
+          "ticker": "AVGO",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 393.69,
+          "rsi": 62.58,
+          "sma_fast": 341.35,
+          "sma_slow": 369.12,
+          "macd": 18.8516,
+          "volume_ratio": 0.51
+        },
+        {
+          "ticker": "ADBE",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 201.79,
+          "rsi": 37.7,
+          "sma_fast": 228.2,
+          "sma_slow": 239.65,
+          "macd": -6.4849,
+          "volume_ratio": 0.59
+        },
+        {
+          "ticker": "CSCO",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 137.38,
+          "rsi": 77.97,
+          "sma_fast": 109.28,
+          "sma_slow": 107.05,
+          "macd": 8.1719,
+          "volume_ratio": 0.73
+        },
+        {
+          "ticker": "MCD",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 288.72,
+          "rsi": 63.35,
+          "sma_fast": 273.48,
+          "sma_slow": 270.85,
+          "macd": 4.06,
+          "volume_ratio": 0.45
+        },
+        {
+          "ticker": "NKE",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 32.47,
+          "rsi": 40.21,
+          "sma_fast": 35.74,
+          "sma_slow": 39.89,
+          "macd": -0.7658,
+          "volume_ratio": 0.72
+        },
+        {
+          "ticker": "AMD",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 473.05,
+          "rsi": 50.32,
+          "sma_fast": 481.55,
+          "sma_slow": 462.31,
+          "macd": 2.2876,
+          "volume_ratio": 0.57
+        },
+        {
+          "ticker": "QCOM",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 160.38,
+          "rsi": 47.6,
+          "sma_fast": 166.02,
+          "sma_slow": 172.03,
+          "macd": -0.6592,
+          "volume_ratio": 0.56
+        },
+        {
+          "ticker": "ORCL",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 113.42,
+          "rsi": 50.1,
+          "sma_fast": 115.93,
+          "sma_slow": 146.72,
+          "macd": 1.1097,
+          "volume_ratio": 0.65
+        },
+        {
+          "ticker": "GS",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 803.22,
+          "rsi": 43.53,
+          "sma_fast": 847.76,
+          "sma_slow": 936.42,
+          "macd": -9.0127,
+          "volume_ratio": 0.53
+        },
+        {
+          "ticker": "CAT",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 574.12,
+          "rsi": 48.68,
+          "sma_fast": 592.52,
+          "sma_slow": 779.43,
+          "macd": -2.842,
+          "volume_ratio": 0.5
+        },
+        {
+          "ticker": "CRM",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 152.95,
+          "rsi": 25.25,
+          "sma_fast": 195.65,
+          "sma_slow": 194.25,
+          "macd": -11.7631,
+          "volume_ratio": 0.67
+        },
+        {
+          "ticker": "SPY",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 729.61,
+          "rsi": 51.5,
+          "sma_fast": 734.66,
+          "sma_slow": 733.99,
+          "macd": 0.9043,
+          "volume_ratio": 0.98
+        },
+        {
+          "ticker": "QQQ",
+          "date": "2026-12-30",
+          "signal": "HOLD",
+          "close": 669.63,
+          "rsi": 52.16,
+          "sma_fast": 669.18,
+          "sma_slow": 687.83,
+          "macd": 3.1406,
+          "volume_ratio": 0.71
+        }
+      ],
+      "portfolio_value": 10111.99
     }
   ],
   "created": "2026-06-08"
